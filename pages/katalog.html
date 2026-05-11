@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Katalog Kamera</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="bg-stone-950 text-white min-h-screen">
+
+  <nav class="bg-stone-900 border-b border-stone-800 px-6 py-4 flex justify-between items-center">
+
+    <h1 class="text-2xl font-bold text-amber-400">
+      📷 LensRent
+    </h1>
+
+    <div class="flex gap-6">
+      <a href="../ui/index.html">Home</a>
+      <a href="katalog.html" class="text-amber-400">Katalog</a>
+      <a href="booking.html">Booking</a>
+    </div>
+
+  </nav>
+
+  <section class="max-w-6xl mx-auto px-6 py-16">
+
+    <h1 class="text-4xl font-bold mb-10">
+      Katalog Kamera
+    </h1>
+
+    <div id="listKamera" class="grid md:grid-cols-3 gap-6"></div>
+
+  </section>
+
+  <script src="../logic/script.js"></script>
+
+</body>
+</html>

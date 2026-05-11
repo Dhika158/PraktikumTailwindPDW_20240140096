@@ -1,0 +1,39 @@
+{
+  "kamera": [
+    {
+      "id": 1,
+      "nama": "Canon EOS 200D",
+      "tipe": "DSLR",
+      "harga": 75000,
+      "status": "Tersedia",
+      "emoji": "📷"
+    },
+
+    {
+      "id": 2,
+      "nama": "Canon EOS 90D",
+      "tipe": "DSLR",
+      "harga": 120000,
+      "status": "Tersedia",
+      "emoji": "📷"
+    },
+
+    {
+      "id": 3,
+      "nama": "Sony Alpha A7III",
+      "tipe": "Mirrorless",
+      "harga": 100000,
+      "status": "Tersedia",
+      "emoji": "🎥"
+    },
+
+    {
+      "id": 4,
+      "nama": "DJI Mini 3 Pro",
+      "tipe": "Drone",
+      "harga": 200000,
+      "status": "Tersedia",
+      "emoji": "🚁"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+<!-- pages/booking.html -->
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Booking Kamera</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="bg-stone-950 text-white min-h-screen flex items-center justify-center px-4 py-10">
+
+  <div class="w-full max-w-xl bg-stone-900 border border-stone-800 rounded-[30px] p-10 shadow-2xl">
+
+    <h1 class="text-5xl font-extrabold text-amber-400 mb-12">
+      Form Booking
+    </h1>
+
+    <!-- Nama -->
+
+    <div class="mb-7">
+
+      <label class="block text-gray-300 mb-3 text-xl">
+        Nama
+      </label>
+
+      <input
+        type="text"
+        id="nama"
+        placeholder="Nama kamu..."
+        class="custom-input"
+      >
+
+    </div>
+
+    <!-- Tanggal -->
+
+    <div class="mb-7">
+
+      <label class="block text-gray-300 mb-3 text-xl">
+        Tanggal
+      </label>
+
+      <input
+        type="date"
+        id="tanggal"
+        class="custom-input"
+      >
+
+    </div>
+
+    <!-- Durasi -->
+
+    <div class="mb-7">
+
+      <label class="block text-gray-300 mb-3 text-xl">
+        Durasi (hari)
+      </label>
+
+      <input
+        type="number"
+        id="durasi"
+        placeholder="Contoh: 2"
+        class="custom-input"
+      >
+
+    </div>
+
+    <!-- Kamera -->
+
+    <div class="mb-7">
+
+      <label class="block text-gray-300 mb-3 text-xl">
+        Pilih Kamera
+      </label>
+
+      <select
+        id="kamera"
+        class="custom-input"
+      >
+
+        <option value="75000">
+          📷 Canon EOS 200D — Rp 75.000/hari
+        </option>
+
+        <option value="120000">
+          📷 Canon EOS 90D — Rp 120.000/hari
+        </option>
+
+        <option value="100000">
+          🎥 Sony Alpha A7III — Rp 100.000/hari
+        </option>
+
+        <option value="80000">
+          🎥 Sony ZV-E10 — Rp 80.000/hari
+        </option>
+
+        <option value="150000">
+          🎥 Nikon Z6 II — Rp 150.000/hari
+        </option>
+
+        <option value="200000">
+          🚁 DJI Mini 3 Pro — Rp 200.000/hari
+        </option>
+
+      </select>
+
+    </div>
+
+    <!-- Harga -->
+
+    <div
+      id="hargaBox"
+      class="hidden bg-stone-800 border border-stone-700 rounded-xl p-4 mb-6 text-amber-300 font-semibold"
+    ></div>
+
+    <!-- Button -->
+
+    <button
+      onclick="booking()"
+      class="booking-btn"
+    >
+      Booking Sekarang
+    </button>
+
+    <!-- Success -->
+
+    <div
+      id="success"
+      class="hidden mt-6 bg-green-500/10 border border-green-500/20 text-green-300 rounded-xl p-4 text-center"
+    >
+      Booking berhasil!
+    </div>
+
+  </div>
+
+  <script src="../logic/script.js"></script>
+
+</body>
+</html>
